@@ -33,13 +33,17 @@ body {
   padding: 32px 16px;
   background: var(--bg);
   color: var(--text);
-  font-family: "Segoe UI", Tahoma, Vazirmatn, Arial, sans-serif;
+  font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+}
+
+html[dir="rtl"] body {
+  font-family: "Vazirmatn", Tahoma, Arial, sans-serif;
 }
 
 .lang-toggle {
   position: fixed;
   top: 16px;
-  inset-inline-end: 16px;
+  left: 16px;
   background: var(--card-bg);
   color: var(--text);
   border: 1px solid var(--border);
