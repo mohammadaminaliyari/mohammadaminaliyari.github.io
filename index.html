@@ -64,20 +64,22 @@
 <body>
 <div class="bg-decor" aria-hidden="true"></div>
 
-<button id="lang-toggle" class="lang-toggle" aria-label="Toggle language">
-  <span class="globe" aria-hidden="true">
-    <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.7-3.8-9s1.3-6.4 3.8-9z"/></svg>
-  </span>
-  <span class="lang-label">EN</span>
-</button>
-
 <main class="card">
+  <button id="lang-toggle" class="lang-toggle" type="button" role="switch" aria-checked="false" aria-label="Switch language / تغییر زبان" data-lang="fa">
+    <span class="toggle-track">
+      <span class="toggle-thumb" aria-hidden="true"></span>
+      <span class="toggle-option fa" aria-hidden="true">فا</span>
+      <span class="toggle-option en" aria-hidden="true">EN</span>
+    </span>
+  </button>
+
   <div class="avatar-ring">
     <img class="avatar" src="https://avatars.githubusercontent.com/u/206060946?v=4" alt="Mohammadamin Aliyari" width="96" height="96" loading="eager">
   </div>
 
   <h1 data-fa="محمدامین علی‌یاری" data-en="Mohammadamin Aliyari">محمدامین علی‌یاری</h1>
   <p class="title" data-fa="کارشناس بازاریابی محتوایی و محقق ارزهای دیجیتال" data-en="Content Marketing Specialist and Crypto Researcher">کارشناس بازاریابی محتوایی و محقق ارزهای دیجیتال</p>
+  <p class="interests" data-fa="علاقه‌مند به تکنولوژی، وب، اقتصاد، کریپتو و فوتبال" data-en="Interested in technology, the web, economics, crypto and football">علاقه‌مند به تکنولوژی، وب، اقتصاد، کریپتو و فوتبال</p>
 
   <nav class="links" aria-label="Social links">
     <a class="link" style="--accent:var(--brand-email)" href="mailto:mohammadaminaliyari@gmail.com">
@@ -99,13 +101,13 @@
     </a>
 
     <a class="link" style="--accent:var(--brand-telegram)" href="https://t.me/mohammadaminaliyari" target="_blank" rel="noopener">
-      <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M22 2 2.5 10.1c-1.3.55-1.3 1.32-.24 1.65l4.99 1.56 1.94 5.9c.24.66.42.92.85.92.34 0 .5-.15.72-.37l1.8-1.75 4.98 3.65c.83.46 1.42.22 1.63-.77l3.06-14.4c.3-1.24-.42-1.79-1.21-1.5zM8.5 13.8l9.1-5.7c.44-.27.85-.12.51.17l-7.6 6.85-.3 3.2-1.71-4.52z"/></svg></span>
+      <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg></span>
       <span class="link-text" data-fa="تلگرام" data-en="Telegram">تلگرام</span>
       <span class="chevron" aria-hidden="true"></span>
     </a>
 
     <a class="link" style="--accent:var(--brand-telegram)" href="https://t.me/InsightAmin" target="_blank" rel="noopener">
-      <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M22 2 2.5 10.1c-1.3.55-1.3 1.32-.24 1.65l4.99 1.56 1.94 5.9c.24.66.42.92.85.92.34 0 .5-.15.72-.37l1.8-1.75 4.98 3.65c.83.46 1.42.22 1.63-.77l3.06-14.4c.3-1.24-.42-1.79-1.21-1.5zM8.5 13.8l9.1-5.7c.44-.27.85-.12.51.17l-7.6 6.85-.3 3.2-1.71-4.52z"/></svg></span>
+      <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg></span>
       <span class="link-text" data-fa="کانال تلگرام" data-en="Telegram Channel">کانال تلگرام</span>
       <span class="chevron" aria-hidden="true"></span>
     </a>
@@ -130,13 +132,15 @@
   </nav>
 
   <footer>
-    <span data-fa="ساخته‌شده با ❤" data-en="Built with ❤">ساخته‌شده با ❤</span>
+    <span class="made-with">
+      <span data-fa="ساخته‌شده با" data-en="Built with">ساخته‌شده با</span>
+      <svg class="heart" viewBox="0 0 24 24" width="13" height="13" fill="#ef4444" aria-hidden="true"><path d="M12 21s-6.716-4.35-9.428-8.031C.826 10.646 1.08 7.36 3.343 5.343 5.28 3.61 8.2 3.82 10 5.6L12 7.6l2-2c1.8-1.78 4.72-1.99 6.657-.257 2.263 2.017 2.517 5.303.771 7.626C18.716 16.65 12 21 12 21z"/></svg>
+    </span>
   </footer>
 </main>
 
 <script>
 const toggle = document.getElementById('lang-toggle');
-const langLabel = toggle.querySelector('.lang-label');
 const html = document.documentElement;
 let lang = 'fa';
 function apply() {
@@ -145,7 +149,8 @@ function apply() {
   });
   html.lang = lang;
   html.dir = lang === 'fa' ? 'rtl' : 'ltr';
-  langLabel.textContent = lang === 'fa' ? 'EN' : 'FA';
+  toggle.dataset.lang = lang;
+  toggle.setAttribute('aria-checked', String(lang === 'en'));
 }
 toggle.addEventListener('click', () => {
   lang = lang === 'fa' ? 'en' : 'fa';
