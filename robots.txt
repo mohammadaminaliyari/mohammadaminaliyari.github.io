@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mohammadaminaliyari.github.io/sitemap.xml
+Sitemap: https://mohammadaminaliyari.ir/sitemap.xml
