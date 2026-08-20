@@ -1,0 +1,34 @@
+name: انتشار روی هاست
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:        # اجرای دستی از تب Actions
+
+concurrency:
+  group: deploy
+  cancel-in-progress: true  # اگر چند push پشت‌سرهم شد، فقط آخری برود
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      # اکانت FTP از قبل داخل public_html همین دامنه محدود شده، پس
+      # server-dir همان ریشه است. مسیر روی سرور:
+      # /home/tabdex/domains/mohammadaminaliyari.ir/public_html
+      - name: آپلود با FTP
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server:   ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ftps
+          server-dir: ./
+          # این فایل‌ها مال گیت و گیت‌هاب‌اند و جایی روی سایت ندارند
+          exclude: |
+            **/.git*
+            **/.git*/**
+            **/.github/**
+            README.md
