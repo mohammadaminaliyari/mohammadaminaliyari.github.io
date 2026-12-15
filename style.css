@@ -288,10 +288,9 @@ footer {
 .made-with {
   display: inline-flex;
   align-items: center;
-  gap: 5px;
+  gap: 4px;
+  vertical-align: middle;
 }
-
-.heart { flex-shrink: 0; }
 
 @media (prefers-reduced-motion: reduce) {
   .card { animation: none; }
