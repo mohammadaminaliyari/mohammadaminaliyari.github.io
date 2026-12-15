@@ -157,7 +157,38 @@ html[dir="rtl"] body {
   color: #fff;
 }
 
+.footer-heart {
+  display: grid;
+  transition: transform 240ms ease-out, filter 240ms ease-out;
+}
+
+.footer-heart img {
+  grid-area: 1 / 1;
+  transition: opacity 230ms ease-in-out;
+}
+
+.footer-heart img:last-child { opacity: 0; }
+
+.made-with:is(:hover, :focus-visible) .footer-heart {
+  transform: scale(1.1);
+  filter: drop-shadow(0 2px 4px rgba(153, 63, 227, .38));
+  animation: heart-beat 620ms ease-in-out;
+}
+
+.made-with:is(:hover, :focus-visible) .footer-heart img:first-child { opacity: 0; }
+.made-with:is(:hover, :focus-visible) .footer-heart img:last-child { opacity: 1; }
+
+@keyframes heart-beat {
+  0% { transform: scale(1); }
+  24% { transform: scale(1.29) rotate(-7deg); }
+  45% { transform: scale(1.04); }
+  68% { transform: scale(1.19) rotate(3deg); }
+  100% { transform: scale(1.1); }
+}
+
 @media (prefers-reduced-motion: reduce) {
+  .footer-heart, .footer-heart img { transition: none; }
+  .made-with:is(:hover, :focus-visible) .footer-heart { animation: none; transform: none; }
   .toggle-thumb { transition: none; }
 }
 
