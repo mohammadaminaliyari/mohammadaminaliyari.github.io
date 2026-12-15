@@ -7,7 +7,6 @@
   --accent: #2563eb;
   --accent-2: #7c3aed;
   --link-bg: rgba(255, 255, 255, 0.55);
-  --link-bg-hover: rgba(255, 255, 255, 0.9);
   --border: rgba(20, 22, 30, 0.08);
   --shadow: rgba(37, 99, 235, 0.12);
 
@@ -30,7 +29,6 @@
     --accent: #6d93f7;
     --accent-2: #a78bfa;
     --link-bg: rgba(255, 255, 255, 0.04);
-    --link-bg-hover: rgba(255, 255, 255, 0.09);
     --border: rgba(255, 255, 255, 0.08);
     --shadow: rgba(0, 0, 0, 0.4);
 
@@ -265,22 +263,16 @@ h1 {
   border-radius: 14px;
   font-size: 13.5px;
   font-weight: 500;
-  transition: background-color 0.18s ease, border-color 0.18s ease, transform 0.15s ease, box-shadow 0.18s ease;
+  transition: border-color 0.18s ease;
 }
 
 .link:hover,
 .link:focus-visible {
-  background-color: var(--link-bg-hover);
-  background-color: color-mix(in srgb, var(--accent, var(--text)) 10%, var(--link-bg-hover));
   border-color: var(--accent, var(--border));
   border-color: color-mix(in srgb, var(--accent, var(--text)) 35%, var(--border));
-  transform: translateY(-2px);
-  box-shadow: 0 8px 20px var(--shadow);
-  box-shadow: 0 8px 20px color-mix(in srgb, var(--accent, var(--text)) 18%, transparent);
 }
 
 .link:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-.link:active { transform: translateY(0); }
 
 .link-text { flex: 1; text-align: start; }
 
@@ -290,23 +282,6 @@ h1 {
   color: var(--accent, var(--muted));
   transition: color 0.18s ease, transform 0.18s ease;
 }
-
-.link:hover .icon { transform: scale(1.08); }
-
-.chevron {
-  width: 7px;
-  height: 7px;
-  border-inline-end: 2px solid var(--muted);
-  border-bottom: 2px solid var(--muted);
-  transform: rotate(-45deg);
-  opacity: 0;
-  transition: opacity 0.18s ease, transform 0.18s ease;
-  flex-shrink: 0;
-}
-
-html[dir="rtl"] .chevron { transform: rotate(135deg); }
-
-.link:hover .chevron { opacity: 0.6; }
 
 footer {
   margin-top: 20px;
@@ -325,5 +300,5 @@ footer {
 
 @media (prefers-reduced-motion: reduce) {
   .card { animation: none; }
-  .link, .lang-toggle, .icon, .chevron { transition: none; }
+  .link, .lang-toggle, .icon { transition: none; }
 }
